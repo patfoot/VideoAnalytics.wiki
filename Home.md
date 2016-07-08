@@ -1,3 +1,15 @@
+
+df = DataFrame({'# of Customers':cust_num, 'Description':cust_desc, 'Counter':cust_count,'Wait Time Start':cust_wst,'Wait Time End':cust_wet, 'Checkin Time start': cust_cst,'Checkin Time End':cust_cet, 'Store #': store_num,'City':store_city,'Date of Video':video_date,'Video Start Time' : video_start, 'TD of clicks':user_click,"Total Wait Time":cust_twt,"Total Checkout Time":cust_tct})
+ 
+file_name = "result.xlsx"
+ 
+df.to_excel(file_name,sheet_name = "Readings",header =  True, cols=['# of Customers','Counter','Video Start Time','Description','Wait Time Start','Wait Time End', 'Total Wait Time','Checkin Time Start','Checkin Time End','Total Checkout Time','Store #','City', 'Date of Video','TD of clicks'],index = False)
+
+
+
+
+
+***************************************
 #VideoTracking HOG SVM 
 # -*- coding: utf-8 -*-
 """
